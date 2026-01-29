@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zavala CPA | Financial Architecture</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts: A curated selection for "Squarespace-like" typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Manrope:wght@200;400;500;700&family=Outfit:wght@200;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="theme-minimal-luxury layout-stack">
+
+    <!-- Design Studio Panel -->
+    <div class="design-studio-panel">
+        <div class="panel-header">
+            <h3>✨ Design Studio v4</h3>
+            <button id="togglePanel" class="icon-btn"><i data-lucide="chevron-down"></i></button>
+        </div>
+        <div class="panel-content">
+            <div class="control-group">
+                <label>Structure / Layout</label>
+                <div class="theme-grid">
+                    <button class="layout-btn active" data-layout="layout-stack" title="Classic Top Nav">Stack</button>
+                    <button class="layout-btn" data-layout="layout-sidebar" title="Left Sidebar Nav">Sidebar</button>
+                    <button class="layout-btn" data-layout="layout-split" title="50/50 Split Hero">Split</button>
+                    <button class="layout-btn" data-layout="layout-bento" title="Grid Dashboard">Bento</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <label>Aesthetic Archetype</label>
+                <div class="theme-grid">
+                    <button class="theme-btn active" data-theme="theme-minimal-luxury" title="Cream, Serif, Elegant">The Suffolk</button>
+                    <button class="theme-btn" data-theme="theme-modern-bold" title="High Contrast, Swiss">The Hester</button>
+                    <button class="theme-btn" data-theme="theme-dark-tech" title="Dark Mode, Gradients">The Paloma</button>
+                    <button class="theme-btn" data-theme="theme-editorial" title="Magazine Layout">The Vogue</button>
+                    <button class="theme-btn" data-theme="theme-nature" title="Organic, Soft">The Ojai</button>
+                    <button class="theme-btn" data-theme="theme-corporate" title="Structured, Clean">The Slate</button>
+                </div>
+            </div>
+            
+            <div class="control-group">
+                <label>Content Strategy</label>
+                <div class="copy-grid">
+                    <button class="copy-btn active" data-version="v1" title="The Wealth Architect">Architect</button>
+                    <button class="copy-btn" data-version="v2" title="Your Financial Partner">Partner</button>
+                    <button class="copy-btn" data-version="v3" title="Digital-First CPA">Digital</button>
+                    <button class="copy-btn" data-version="v4" title="Results-Driven">Results</button>
+                    <button class="copy-btn" data-version="v5" title="Peace of Mind">Peace</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <label>Language</label>
+                <div class="lang-switch">
+                    <button class="lang-btn active" data-lang="en">English</button>
+                    <button class="lang-btn" data-lang="es">Español</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="Zavala+fondo+negro.webp" alt="Zavala CPA" class="logo-img">
+            </a>
+            <div class="nav-links">
+                <a href="#services" data-i18n="nav_services">Expertise</a>
+                <a href="#philosophy" data-i18n="nav_about">Philosophy</a>
+                <a href="#contact" class="btn-nav" data-i18n="nav_cta">Client Portal</a>
+            </div>
+            <button class="mobile-menu-btn"><i data-lucide="menu"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="hero-bg-image"></div> <!-- Image controlled by CSS variable -->
+        <div class="hero-overlay"></div>
+        <div class="container hero-content scroll-reveal">
+            <div class="hero-label" data-i18n="hero_badge">The Wealth Architect</div>
+            <h1 data-i18n="hero_title">Wealth is <br><em>Architected.</em></h1>
+            <p class="hero-sub" data-i18n="hero_sub">Precision tax strategy and financial advisory for the modern era.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary" data-i18n="hero_cta_primary">Begin Inquiry</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Intro / Philosophy Section (Editorial Layout) -->
+    <section id="philosophy" class="intro-section">
+        <div class="container grid-split">
+            <div class="split-text scroll-reveal">
+                <h2 data-i18n="about_title">The Antidote to Uncertainty.</h2>
+                <div class="separator"></div>
+                <p data-i18n="about_p1">In a volatile economic landscape, passive accounting is a liability. You require an active partner—a financial architect who understands the nuance of your ambition.</p>
+                <p data-i18n="about_p2">Zavala CPA blends high-touch strategy with digital-first efficiency. We don't just file forms; we structure your future.</p>
+                
+                <div class="stat-row">
+                    <div class="stat">
+                        <span class="stat-val">100%</span>
+                        <span class="stat-lbl" data-i18n="stat_digital">Paperless</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-val">24h</span>
+                        <span class="stat-lbl" data-i18n="stat_access">Response</span>
+                    </div>
+                </div>
+            </div>
+            <div class="split-image scroll-reveal delay-100">
+                <div class="image-wrapper img-tall"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section (Card Grid) -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 data-i18n="services_title">Capabilities</h2>
+            </div>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-item scroll-reveal delay-100">
+                    <div class="service-num">01</div>
+                    <div class="service-content">
+                        <h3 data-i18n="srv_tax_title">Strategic Tax Planning</h3>
+                        <p data-i18n="srv_tax_desc">Proactive liability minimization and year-round scenario analysis.</p>
+                        <a href="#" class="link-arrow">Learn More →</a>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-item scroll-reveal delay-200">
+                    <div class="service-num">02</div>
+                    <div class="service-content">
+                        <h3 data-i18n="srv_biz_title">Entity Structuring</h3>
+                        <p data-i18n="srv_biz_desc">Optimizing your legal structure for protection and tax efficiency.</p>
+                        <a href="#" class="link-arrow">Learn More →</a>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-item scroll-reveal delay-300">
+                    <div class="service-num">03</div>
+                    <div class="service-content">
+                        <h3 data-i18n="srv_book_title">Financial Intelligence</h3>
+                        <p data-i18n="srv_book_desc">CFO-level bookkeeping and reporting to drive decision making.</p>
+                        <a href="#" class="link-arrow">Learn More →</a>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-item scroll-reveal delay-400">
+                    <div class="service-num">04</div>
+                    <div class="service-content">
+                        <h3 data-i18n="srv_global_title">Bilingual Advisory</h3>
+                        <p data-i18n="srv_global_desc">Seamless support in English and Spanish for global citizens.</p>
+                        <a href="#" class="link-arrow">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Break / Parallax -->
+    <section class="image-break scroll-reveal">
+        <div class="break-content">
+            <h2 data-i18n="break_quote">"Strategy is the difference between making money and building wealth."</h2>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer id="contact" class="footer-section">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo-large">ZAVALA</div>
+                <p data-i18n="footer_tagline">Elite Financial Services.</p>
+                <div class="contact-block">
+                    <p>Fayetteville, AR</p>
+                    <p>clients@zavalacpa.com</p>
+                    <p>(479) 332-3739</p>
+                </div>
+            </div>
+            <div class="footer-nav">
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Portal Login</a>
+                <a href="#">Schedule Consult</a>
+            </div>
+        </div>
+        <div class="container footer-sub">
+            <p>&copy; 2026 Zavala CPA, PLLC.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        
+        // Simple Intersection Observer for scroll reveals
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.scroll-reveal').forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
